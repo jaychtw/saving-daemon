@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=contain">
+<meta name="theme-color" content="#030b16">
+<meta name="description" content="Guide a living AI through a failing data center in this two-layer pixel-art puzzle adventure by Jolly Chubby Studio.">
+<title>Saving Daemon — Jolly Chubby Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23051829'/%3E%3Cpath d='M3 9 16 3 29 9 29 23 16 29 3 23Z M3 9 16 15 29 9 M16 15V29' fill='none' stroke='%2339f7ef' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#030810;color:white;overscroll-behavior:none}
+body{display:grid;place-items:center;background:radial-gradient(ellipse at center,#0f2337,#02060e 82%);font-family:monospace}
+#shell{position:relative;isolation:isolate;user-select:none;-webkit-user-select:none;touch-action:none}
+canvas{width:100%;height:100%;display:block;outline:0}
+#controls{position:absolute;inset:0;pointer-events:none}
+button{display:block;position:absolute;pointer-events:auto;border:0;background:transparent;padding:0;margin:0;cursor:pointer;touch-action:manipulation;color:inherit;border-radius:2px}
+button:focus{outline:none}
+button:focus-visible{outline:3px solid white;outline-offset:2px;box-shadow:0 0 0 5px #04162c}
+#status,h1{position:absolute;clip-path:inset(50%);overflow:hidden;height:1px;width:1px;margin:0;white-space:nowrap}
+@media(forced-colors:active){canvas,button{forced-color-adjust:none}}
+</style>
+</head>
+<body>
+<main id="shell">
+<h1>Saving Daemon</h1>
+<img hidden id="art" alt="" src="title.webp">
+<canvas id="screen" role="img" aria-label="Saving Daemon">Saving Daemon requires a browser with Canvas support.</canvas>
+<div id="controls"></div>
+<div id="status" role="status" aria-live="polite" aria-atomic="true"></div>
+</main>
+<script src="sectors.js"></script>
+<script src="engine.js"></script>
+<script src="env.js"></script>
+<script src="actors.js"></script>
+<script src="portrait.js"></script>
+<script src="sound.js"></script>
+<script src="draw.js"></script>
+<script src="style.js"></script>
+<script src="story.js"></script>
+<script src="purge.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
